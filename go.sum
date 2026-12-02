@@ -834,6 +834,8 @@ github.com/weeb-vip/go-outbox-lib v1.0.0 h1:DFaYLpYKAhSJiClD6CePu1riKEEy1ionME5G
 github.com/weeb-vip/go-outbox-lib v1.0.0/go.mod h1:UDc6uDKXm2fTrV3AWTkUoA4uzx68r93LmlSUzLzErR4=
 github.com/weeb-vip/go-tracing-lib v1.0.0 h1:COKIibl1r+NR1O5O7JmNHIKgrlRra1hFrgSTL1G57TM=
 github.com/weeb-vip/go-tracing-lib v1.0.0/go.mod h1:5l31B3qvY2ZybDZONAkBM8/FSmJiKGyDr+cewkiTFCE=
+github.com/weeb-vip/go-tracing-lib v1.0.1 h1:r+rkipRiGC94wf/56+REXSkKJPRyco4K1jnjYNz47Og=
+github.com/weeb-vip/go-tracing-lib v1.0.1/go.mod h1:5l31B3qvY2ZybDZONAkBM8/FSmJiKGyDr+cewkiTFCE=
 github.com/xanzy/go-gitlab v0.15.0 h1:rWtwKTgEnXyNUGrOArN7yyc3THRkpYcKXIXia9abywQ=
 github.com/xanzy/go-gitlab v0.15.0/go.mod h1:8zdQa/ri1dfn8eS3Ir1SyfvOKlw7WBJ8DVThkpGiXrs=
 github.com/xdg-go/pbkdf2 v1.0.0 h1:Su7DPu48wXMwC3bs7MCNG+z4FhcyEuz5dlvchbq0B0c=
