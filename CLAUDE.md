@@ -88,6 +88,7 @@ golangci-lint run --fix
 ### Service Structure
 - **GraphQL API**: Federation-enabled GraphQL service exposing user authentication and management operations
 - **JWT Authentication**: Rotating signing keys with configurable validity periods
+- **Field auth**: `@Authenticated` requires a signed-in user; `@hasRole(role: "admin")` on a field also requires that role in the gateway-set `x-user-roles` header (UNAUTHORIZED without a user, FORBIDDEN without the role)
 - **Event-Driven**: Kafka integration for publishing/consuming user events
 - **Storage**: MinIO integration for object storage needs
 
