@@ -64,6 +64,7 @@ func BuildRootHandler(tokenizer jwt.Tokenizer) http.Handler { // nolint
 
 		return next(ctx)
 	}
+	cfg.Directives.HasRole = hasRoleDirective
 	srv := handler.NewDefaultServer(generated.NewExecutableSchema(cfg))
 	srv.SetErrorPresenter(resolverpkg.ErrorPresenter)
 	srv.Use(apollotracing.Tracer{})
